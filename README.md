@@ -4,7 +4,7 @@
 **Paralelo / grupo:** [6SA o 6SB] / [N.º de grupo]
 **Integrantes:** [Nombre 1 – rol] · [Nombre 2 – rol] · [Nombre 3 – rol] · [Nombre 4 – rol]
 
-> ⚠️ **Todos los datos son ficticios y el pago es SIMULADO.** No se procesan pagos reales
+>  **Todos los datos son ficticios y el pago es SIMULADO.** No se procesan pagos reales
 > ni se usan datos personales reales. Proyecto académico.
 
 ## 1. Descripción
