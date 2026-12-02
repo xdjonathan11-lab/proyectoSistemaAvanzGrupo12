@@ -45,7 +45,7 @@
 ## 3. Instalación y ejecución
 
 ```bash
-# 1) Clonar y configurar credenciales (NO se suben al repositorio)
+# 1) Clonar y configurar credenciales NO se suben al repositorio
 git clone <URL-del-repositorio>
 cd <carpeta-del-repositorio>
 cp .env.example .env          # edite DB_PASSWORD en .env
